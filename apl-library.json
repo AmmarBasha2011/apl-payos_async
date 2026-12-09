@@ -1,20 +1,20 @@
 {
-  "name": "payos_async",
-  "package": "payos-async",
-  "version": "1.0.0",
-  "title": "مكتبة payos_async — مكتبة payos للغة APL للغة APL",
-  "description": "مكتبة payos للغة APL. كلمات عربية للغة APL تلف حزمة payos.",
-  "entry": "payos_async_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "payos-async"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "payos_async"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-payos_async"
+ "name": "payos_async",
+ "package": "payos-async",
+ "version": "1.0.0",
+ "title": "مكتبة payos_async للغة APL",
+ "description": "مكتبة payos للغة APL. كلمات عربية للغة APL تلف حزمة payos.",
+ "entry": "payos_async_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "payos-async"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "payos_async"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-payos_async"
 }

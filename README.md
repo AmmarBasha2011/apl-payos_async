@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة payos_async للغة APL
 
 مكتبة payos للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `payos`.
